@@ -2,7 +2,7 @@
 
 Full-stack developer based in Sudbury, ON. I build real-time web applications, scalable backends, and AI-integrated platforms with a focus on type-safe architecture, custom DSLs, and fast execution.
 
-- 🏆 **Competitive Track Record:** Perfect Score (75/75) on the Waterloo CCC (Junior), multiple Waterloo Mathematics Distinctions (Galois, Fermat, CSMC), and GDG Sudbury Hackathon Winner.
+- 🏆 **Competitive Track Record:** Perfect Score (75/75) on the Waterloo CCC (Junior) and multiple Waterloo Mathematics Distinctions (Galois, Fermat, CSMC).
 - ⚙️ **Workflow Philosophy:** I do the vast majority of my prototyping, R&D, and architectural experimentation locally to keep iteration overhead near zero. This GitHub serves primarily as a curated catalogue of production-ready, deployable systems and core utilities.
 - 📫 **Reach Me:** [LinkedIn](https://www.linkedin.com/in/zach-fotso-b6329729b) | zachariasfotso2@gmail.com
 
